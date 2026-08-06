@@ -12,6 +12,17 @@ Works without internet using Wi-Fi Direct mesh networking.
 - Morse Signals: Flashlight and vibration signalling
 - Scam Detector: Detect fake messages and scams (needs internet)
 
+## How to open this project
+
+Since this repo contains the app folder contents directly:
+
+1. Download ZIP from GitHub (Code → Download ZIP)
+2. Extract the ZIP
+3. On your PC create a new folder called: SurakshaNet
+4. Inside it create another folder called: app
+5. Copy everything from the ZIP into the app folder
+6. Open Android Studio → Open → select the SurakshaNet folder
+   
 ## How to run it
 
 1. Download or clone this repository
