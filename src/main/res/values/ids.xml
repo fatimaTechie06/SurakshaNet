@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnScam" type="id" />
+    <item name="btnSilent" type="id" />
+    <item name="btnAI" type="id" />
+    <item name="btnMedical" type="id" />
+    <item name="btnEvacuate" type="id" />
+    <item name="btnMessages" type="id" />
+    <item name="btnEmergency" type="id" />
+    <item name="cardOnline" type="id" />
+    <item name="cardOffline" type="id" />
+    <item name="btnDiscover" type="id" />
+    <item name="tvDiscoveryStatus" type="id" />
+    <item name="listPeers" type="id" />
+    <item name="tvNoPeers" type="id" />
+    <item name="panelConnected" type="id" />
+    <item name="tvGroupOwner" type="id" />
+    <item name="tvHostAddress" type="id" />
+    <item name="btnDisconnect" type="id" />
+    <item name="tvSOSIcon" type="id" />
+    <item name="tvSOSTitle" type="id" />
+    <item name="tvSOSSender" type="id" />
+    <item name="tvSOSTime" type="id" />
+    <item name="tvSOSHops" type="id" />
+    <item name="viewPulse" type="id" />
+    <item name="btnDismiss" type="id" />
+    <item name="etMorseText" type="id" />
+    <item name="tvMorsePreview" type="id" />
+    <item name="btnFlashMorse" type="id" />
+    <item name="btnVibrateMorse" type="id" />
+    <item name="tvSignalStatus" type="id" />
+    <item name="btnStopSignal" type="id" />
+</resources>

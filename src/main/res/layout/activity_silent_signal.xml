@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Silent Signals"
+        android:textColor="@color/accent_green"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Communicate without sound"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Morse input -->
+    <EditText
+        android:id="@+id/etMorseText"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_card"
+        android:hint="Type message to send in Morse..."
+        android:textColorHint="@color/text_secondary"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:padding="14dp"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvMorsePreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/accent_green"
+        android:textSize="12sp"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"/>
+
+    <!-- Flash button -->
+    <Button
+        android:id="@+id/btnFlashMorse"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_card"
+        android:text="🔦  Flash Morse Code"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Vibration button -->
+    <Button
+        android:id="@+id/btnVibrateMorse"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_card"
+        android:text="📳  Vibrate Morse Code"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tvSignalStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ready"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"/>
+
+    <Button
+        android:id="@+id/btnStopSignal"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_card"
+        android:text="Stop"
+        android:textColor="@color/accent_red"
+        android:textSize="14sp"
+        android:visibility="gone"/>
+
+</LinearLayout>

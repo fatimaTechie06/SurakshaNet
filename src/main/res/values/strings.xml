@@ -1,0 +1,21 @@
+<resources>
+
+    <string name="app_name">SurakshaNet</string>
+    <string name="tagline">Survive. Communicate. Stay Safe.</string>
+    <string name="select_mode">Select Mode</string>
+    <string name="offline_mode">Offline Mode</string>
+    <string name="online_mode">Online Mode</string>
+    <string name="offline_desc">Mesh network · No internet needed</string>
+    <string name="online_desc">Scam &amp; fake news detection</string>
+    <string name="offline_dashboard">Offline Dashboard</string>
+    <string name="online_dashboard">Online Dashboard</string>
+    <string name="mesh_chat">Mesh Chat</string>
+    <string name="sos">SOS</string>
+    <string name="medical">Medical Guide</string>
+    <string name="ai_assistant">AI Assistant</string>
+    <string name="silent_comm">Silent Signals</string>
+    <string name="evacuation">Evacuation Map</string>
+    <string name="scam_detector">Scam Detector</string>
+    <string name="connected_peers">Connected Peers: 0</string>
+    <string name="status_offline">● No peers connected</string>
+</resources>
