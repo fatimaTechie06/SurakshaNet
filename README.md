@@ -38,4 +38,4 @@ Since this repo contains the app folder contents directly:
 - Wi-Fi Direct for peer-to-peer communication
 - Google ML Kit for screenshot text reading
 - Google Gemini API for scam detection
-- SQLite for offline message storage
+- SQLite for offline message storage.
